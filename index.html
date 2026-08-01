@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="GPTAdmissions helps universities answer student questions, recommend programs, and capture qualified admissions leads with AI." />
+  <title>GPTAdmissions | AI Recruitment Assistant for Universities</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="GPTAdmissions home">
+        <span class="brand-mark">G</span>
+        <span>GPTAdmissions</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#product">Product</a>
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+      <a class="btn btn-small btn-outline" href="#demo">Request Demo</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">AI recruitment assistant for higher education</div>
+          <h1>Turn your admissions website into a <span>24/7 student recruitment assistant.</span></h1>
+          <p class="hero-text">GPTAdmissions helps prospective students discover programs, understand tuition and scholarships, and connect with the right admissions counselor—using only university-approved information.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#demo">Book a Demo</a>
+            <a class="btn btn-ghost" href="#product">Explore the Product</a>
+          </div>
+          <div class="trust-row">
+            <span>Source-backed answers</span>
+            <span>Consent-based lead capture</span>
+            <span>University-controlled content</span>
+          </div>
+        </div>
+
+        <div class="chat-card" aria-label="Admissions chatbot preview">
+          <div class="chat-topbar">
+            <div class="chat-avatar">G</div>
+            <div>
+              <strong>Admissions Assistant</strong>
+              <small>Online now</small>
+            </div>
+            <span class="status-dot"></span>
+          </div>
+          <div class="chat-body" id="chatBody">
+            <div class="message bot">Hi! I can help you explore programs, tuition, scholarships, deadlines, and admissions requirements.</div>
+            <div class="message user">I have a bachelor’s degree in pharmacy. Which graduate programs may fit me?</div>
+            <div class="message bot">
+              Based on your background, you may want to explore:
+              <ol>
+                <li>M.S. Health Informatics</li>
+                <li>Master of Public Health</li>
+                <li>M.S. Data Science</li>
+              </ol>
+              <span class="source">Sources: Program catalog and admissions pages</span>
+            </div>
+          </div>
+          <form class="chat-input" id="chatForm">
+            <input id="chatInput" type="text" placeholder="Ask about programs or admissions..." aria-label="Chat message" />
+            <button type="submit" aria-label="Send message">➜</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="logo-strip">
+      <div class="container logo-strip-inner">
+        <span>Built for</span>
+        <strong>Admissions</strong>
+        <strong>Enrollment</strong>
+        <strong>Recruitment</strong>
+        <strong>Graduate Programs</strong>
+        <strong>International Offices</strong>
+      </div>
+    </section>
+
+    <section class="section" id="product">
+      <div class="container">
+        <div class="section-heading centered">
+          <div class="eyebrow">One platform, one student journey</div>
+          <h2>Help students find the right program—and help counselors follow up faster.</h2>
+          <p>GPTAdmissions combines conversational search, program matching, and recruitment intelligence in one admissions-focused platform.</p>
+        </div>
+
+        <div class="feature-grid three">
+          <article class="feature-card">
+            <div class="icon">💬</div>
+            <h3>Admissions Chatbot</h3>
+            <p>Answer questions about programs, deadlines, tuition, scholarships, financial aid, transfer admissions, and international requirements.</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon">🎓</div>
+            <h3>Program Matching</h3>
+            <p>Recommend relevant academic programs based on a student’s education, interests, goals, preferred format, and intended term.</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon">📈</div>
+            <h3>Qualified Lead Capture</h3>
+            <p>Collect student contact details with consent and provide counselors with a summary of the student’s interests and questions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="features">
+      <div class="container split">
+        <div>
+          <div class="eyebrow">For prospective students</div>
+          <h2>Make university information easier to understand.</h2>
+          <p class="lead">Students should not have to open twenty pages to understand one program.</p>
+          <ul class="check-list">
+            <li>Compare programs and delivery formats</li>
+            <li>Find tuition, scholarships, and deadlines</li>
+            <li>Ask questions in everyday language</li>
+            <li>Receive answers with source links</li>
+            <li>Request contact from an admissions counselor</li>
+          </ul>
+        </div>
+        <div class="info-panel student-panel">
+          <div class="panel-label">Student recommendation</div>
+          <h3>M.S. Health Informatics</h3>
+          <p>Strong match for students combining healthcare experience with technology and analytics.</p>
+          <div class="mini-grid">
+            <div><span>Format</span><strong>Online / Hybrid</strong></div>
+            <div><span>Length</span><strong>24 months</strong></div>
+            <div><span>GRE</span><strong>Not required</strong></div>
+            <div><span>Next term</span><strong>Fall 2027</strong></div>
+          </div>
+          <button class="btn btn-primary full" type="button">Request Information</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split reverse">
+        <div class="dashboard-card">
+          <div class="dashboard-head">
+            <div>
+              <small>Recruitment dashboard</small>
+              <h3>New student inquiries</h3>
+            </div>
+            <span class="badge">12 new</span>
+          </div>
+          <div class="stat-row">
+            <div><strong>428</strong><span>Chats</span></div>
+            <div><strong>96</strong><span>Leads</span></div>
+            <div><strong>22.4%</strong><span>Conversion</span></div>
+          </div>
+          <div class="lead-item">
+            <div class="lead-avatar">ML</div>
+            <div><strong>Maria Lopez</strong><span>Online M.S. Health Informatics</span></div>
+            <span class="hot">High</span>
+          </div>
+          <div class="lead-item">
+            <div class="lead-avatar">AK</div>
+            <div><strong>Arjun Kumar</strong><span>M.S. Data Science</span></div>
+            <span class="warm">Medium</span>
+          </div>
+          <div class="lead-item">
+            <div class="lead-avatar">JT</div>
+            <div><strong>Jordan Taylor</strong><span>B.S. Nursing</span></div>
+            <span class="hot">High</span>
+          </div>
+        </div>
+        <div>
+          <div class="eyebrow">For admissions teams</div>
+          <h2>Give counselors the context behind every inquiry.</h2>
+          <p class="lead">Instead of receiving a generic form submission, counselors receive a qualified lead with program interests and conversation history.</p>
+          <ul class="check-list">
+            <li>AI-generated conversation summaries</li>
+            <li>Program interest and intended term</li>
+            <li>Lead status and counselor assignment</li>
+            <li>Top student questions and unanswered topics</li>
+            <li>CSV export and future CRM integrations</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="how">
+      <div class="container">
+        <div class="section-heading centered">
+          <div class="eyebrow">How it works</div>
+          <h2>Launch an admissions assistant in four steps.</h2>
+        </div>
+        <div class="steps-grid">
+          <div class="step"><span>1</span><h3>Connect content</h3><p>Add approved program, tuition, scholarship, admissions, and FAQ pages.</p></div>
+          <div class="step"><span>2</span><h3>Configure your assistant</h3><p>Set university branding, lead fields, contact language, and counselor routing.</p></div>
+          <div class="step"><span>3</span><h3>Embed on your website</h3><p>Add the GPTAdmissions chat widget to admissions and academic program pages.</p></div>
+          <div class="step"><span>4</span><h3>Convert interest into action</h3><p>Capture qualified inquiries and help counselors follow up with better context.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-heading centered">
+          <div class="eyebrow">Simple pilot pricing</div>
+          <h2>Start with one admissions team.</h2>
+          <p>Pricing can scale based on website traffic, number of programs, and integrations.</p>
+        </div>
+        <div class="pricing-grid">
+          <div class="price-card">
+            <h3>Pilot</h3>
+            <div class="price">$750<span>/month</span></div>
+            <p>For small colleges and focused departmental pilots.</p>
+            <ul class="check-list compact">
+              <li>Admissions chatbot</li>
+              <li>Up to 30 programs</li>
+              <li>Lead capture</li>
+              <li>Basic analytics</li>
+              <li>Email notifications</li>
+            </ul>
+            <a class="btn btn-outline full" href="#demo">Start a Pilot</a>
+          </div>
+          <div class="price-card featured">
+            <div class="popular">Most Popular</div>
+            <h3>University</h3>
+            <div class="price">Custom</div>
+            <p>For institution-wide recruitment and enrollment teams.</p>
+            <ul class="check-list compact">
+              <li>Unlimited programs</li>
+              <li>Multiple counselor teams</li>
+              <li>Advanced analytics</li>
+              <li>SSO and role-based access</li>
+              <li>CRM integration options</li>
+            </ul>
+            <a class="btn btn-primary full" href="#demo">Request Pricing</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-section" id="demo">
+      <div class="container cta-grid">
+        <div>
+          <div class="eyebrow light">Launch your AI admissions assistant</div>
+          <h2>See how GPTAdmissions can support your recruitment team.</h2>
+          <p>Share your institution and contact information. This demo form works on the page and can be connected to Formspree, HubSpot, Salesforce, or your own backend.</p>
+        </div>
+        <form class="demo-form" id="demoForm">
+          <div class="form-row">
+            <label>First name<input required name="firstName" type="text" /></label>
+            <label>Last name<input required name="lastName" type="text" /></label>
+          </div>
+          <label>Work email<input required name="email" type="email" /></label>
+          <label>Institution<input required name="institution" type="text" /></label>
+          <label>What would you like to improve?
+            <select name="goal">
+              <option>Student question answering</option>
+              <option>Program discovery</option>
+              <option>Lead generation</option>
+              <option>Admissions analytics</option>
+            </select>
+          </label>
+          <button class="btn btn-light full" type="submit">Request a Demo</button>
+          <p class="form-note" id="formNote">By submitting, you agree to be contacted about GPTAdmissions.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#top"><span class="brand-mark">G</span><span>GPTAdmissions</span></a>
+        <p>AI-powered student recruitment and admissions support for higher education.</p>
+      </div>
+      <div>
+        <strong>Product</strong>
+        <a href="#features">Admissions Chatbot</a>
+        <a href="#features">Program Matching</a>
+        <a href="#features">Lead Intelligence</a>
+      </div>
+      <div>
+        <strong>Company</strong>
+        <a href="mailto:hello@gptadmissions.com">Contact</a>
+        <a href="#demo">Request Demo</a>
+        <a href="#">Privacy</a>
+      </div>
+    </div>
+    <div class="container copyright">© 2026 GPTAdmissions.com. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
